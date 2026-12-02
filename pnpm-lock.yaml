@@ -222,7 +222,7 @@ importers:
         specifier: ^3.10.1
         version: 3.10.1
       rollup:
-        specifier: ^4.68.9
+        specifier: ^4.69.0
         version: 4.69.0
       rollup-plugin-dts:
         specifier: ^6.5.1
