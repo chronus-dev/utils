@@ -57,7 +57,7 @@
     "lint-staged": "^17.6.3",
     "premove": "^4.0.0",
     "prettier": "^3.10.1",
-    "rollup": "^4.69.0",
+    "rollup": "^4.69.1",
     "rollup-plugin-dts": "^6.5.1",
     "simple-git-hooks": "^2.14.0",
     "tslib": "^2.9.1",
@@ -77,5 +77,5 @@
   "engines": {
     "node": ">=24.20.0"
   },
-  "packageManager": "pnpm@12.24.0"
+  "packageManager": "pnpm@12.25.1"
 }
